@@ -17,7 +17,7 @@ function Home() {
           <button className='btn btn-success'>View The LIst</button>
         </div>
         <div className=' items-center mx-5 justify-center'>
-          <img className='md:w-2/3  md:mx-auto' src="src/assets/hero_img.jpg" alt="Hero Book Pic " />
+          <img className='md:w-2/3  md:mx-auto' src="src/assets/hero.png" alt="Hero Book Pic " />
         </div>
       </section>
       <h2 className='text-center font-bold text-3xl my-10'>Books</h2>
